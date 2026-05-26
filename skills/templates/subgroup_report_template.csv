@@ -1,0 +1,1 @@
+﻿subgroup,definition,n,positive_rate,roc_auc,pr_auc,sensitivity_at_cutoff,specificity_at_cutoff,ppv_at_cutoff,calibration_note,disparity_flag,action
