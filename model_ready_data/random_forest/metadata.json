@@ -1,0 +1,16 @@
+{
+  "name": "random_forest",
+  "purpose": "Tree ensemble baseline that does not require scaling but needs missing values imputed for sklearn RandomForest.",
+  "target": "hospital_death",
+  "preprocessing": [
+    "Exclude APACHE prediction outputs.",
+    "Exclude site variables by default.",
+    "Median numeric imputation with missing indicators.",
+    "Categorical Missing category.",
+    "One-hot encoding.",
+    "No scaling."
+  ],
+  "intended_models": [
+    "sklearn RandomForestClassifier"
+  ]
+}

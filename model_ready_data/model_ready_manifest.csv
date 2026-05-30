@@ -1,0 +1,7 @@
+folder,model_or_baseline,train_file,valid_file,test_file,notes
+apache_baseline,APACHE benchmark,train.csv,valid.csv,test.csv,Existing clinical comparator; valid probabilities only for metrics.
+prevalence_baseline,Prevalence baseline,train.csv,valid.csv,test.csv,Predicts training mortality prevalence for all patients.
+regularized_logistic_regression,Regularized Logistic Regression,X_train.npy,X_valid.npy,X_test.npy,"Imputed, one-hot encoded, scaled."
+spline_logistic_regression,Spline Logistic Regression,X_train_base.npy,X_valid_base.npy,X_test_base.npy,Base logistic data plus candidate spline feature list.
+random_forest,Random Forest,X_train.npy,X_valid.npy,X_test.npy,"Imputed, one-hot encoded, not scaled."
+lightgbm_xgboost,XGBoost / LightGBM,X_train_with_site.pkl / X_train_no_site.pkl,X_valid_with_site.pkl / X_valid_no_site.pkl,X_test_with_site.pkl / X_test_no_site.pkl,Native missing path with and without site variables.

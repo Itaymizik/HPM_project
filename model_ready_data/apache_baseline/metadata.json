@@ -1,0 +1,13 @@
+{
+  "name": "apache_baseline",
+  "purpose": "Existing clinical APACHE benchmark, not a trained ML model.",
+  "target": "hospital_death",
+  "features": [
+    "apache_4a_hospital_death_prob",
+    "apache_4a_icu_death_prob"
+  ],
+  "notes": [
+    "Use only valid probability values between 0 and 1 for APACHE discrimination/calibration.",
+    "APACHE columns should not be used as ordinary predictors in main ML models unless testing incremental value."
+  ]
+}

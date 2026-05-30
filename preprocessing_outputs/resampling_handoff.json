@@ -1,0 +1,5 @@
+{
+  "cross_validation": "Use cv_fold_assignments.csv for 5-fold stratified CV and hospital-group CV.",
+  "bootstrap_uncertainty": "In the modeling notebook, bootstrap held-out predictions to estimate confidence intervals for AUROC, PR-AUC, calibration, sensitivity, specificity, PPV, and NPV.",
+  "important_distinction": "Holdout/bootstrap of predictions evaluates a fixed fitted model; CV/bootstrap over the full development process evaluates the model-building procedure."
+}

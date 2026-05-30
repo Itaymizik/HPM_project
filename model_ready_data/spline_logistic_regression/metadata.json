@@ -1,0 +1,31 @@
+{
+  "name": "spline_logistic_regression",
+  "purpose": "Interpretable nonlinear logistic model using spline terms for selected continuous clinical variables.",
+  "target": "hospital_death",
+  "base_preprocessing": "Same as regularized logistic regression.",
+  "spline_candidate_features": [
+    "age",
+    "bmi",
+    "pre_icu_los_days",
+    "d1_heartrate_max",
+    "d1_heartrate_min",
+    "d1_sysbp_max",
+    "d1_sysbp_min",
+    "d1_resprate_max",
+    "d1_resprate_min",
+    "d1_spo2_min",
+    "d1_temp_max",
+    "d1_temp_min",
+    "d1_glucose_max",
+    "d1_creatinine_max",
+    "d1_bun_max",
+    "d1_wbc_max",
+    "d1_hematocrit_min",
+    "d1_sodium_min",
+    "d1_potassium_max"
+  ],
+  "notes": [
+    "Splines are transformations inside a logistic model, not a separate classifier.",
+    "Recommended to create spline terms in the modeling notebook using SplineTransformer."
+  ]
+}

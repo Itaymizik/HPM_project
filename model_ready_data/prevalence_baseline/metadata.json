@@ -1,0 +1,10 @@
+{
+  "name": "prevalence_baseline",
+  "purpose": "Intercept-only baseline predicting training-set mortality prevalence for all patients.",
+  "target": "hospital_death",
+  "train_prevalence": 0.08630230339375766,
+  "notes": [
+    "Useful as a minimum baseline for calibration and log-loss style comparisons.",
+    "Will have no discrimination because all predictions are identical."
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "target": "hospital_death",
+  "id_exclude": [
+    "encounter_id",
+    "patient_id"
+  ],
+  "apache_benchmark_columns": [
+    "apache_4a_hospital_death_prob",
+    "apache_4a_icu_death_prob"
+  ],
+  "site_columns": [
+    "hospital_id",
+    "icu_id"
+  ],
+  "main_exclude": [
+    "encounter_id",
+    "patient_id",
+    "apache_4a_hospital_death_prob",
+    "apache_4a_icu_death_prob"
+  ],
+  "feature_count_with_site": 181,
+  "feature_count_no_site": 179,
+  "numeric_columns_count": 173,
+  "categorical_columns_count": 8,
+  "categorical_columns": [
+    "ethnicity",
+    "gender",
+    "hospital_admit_source",
+    "icu_admit_source",
+    "icu_stay_type",
+    "icu_type",
+    "apache_3j_bodysystem",
+    "apache_2_bodysystem"
+  ],
+  "complete_case_features": [
+    "age",
+    "bmi",
+    "gender",
+    "ethnicity",
+    "elective_surgery",
+    "icu_type",
+    "hospital_admit_source",
+    "icu_admit_source",
+    "pre_icu_los_days",
+    "diabetes_mellitus",
+    "immunosuppression",
+    "solid_tumor_with_metastasis",
+    "d1_heartrate_max",
+    "d1_heartrate_min",
+    "d1_sysbp_max",
+    "d1_sysbp_min",
+    "d1_resprate_max",
+    "d1_resprate_min",
+    "d1_spo2_min",
+    "d1_temp_max",
+    "d1_temp_min",
+    "d1_glucose_max",
+    "d1_creatinine_max",
+    "d1_bun_max",
+    "d1_wbc_max",
+    "d1_hematocrit_min"
+  ],
+  "iterative_features": [
+    "age",
+    "bmi",
+    "gender",
+    "ethnicity",
+    "elective_surgery",
+    "icu_type",
+    "hospital_admit_source",
+    "icu_admit_source",
+    "pre_icu_los_days",
+    "diabetes_mellitus",
+    "immunosuppression",
+    "solid_tumor_with_metastasis",
+    "d1_heartrate_max",
+    "d1_heartrate_min",
+    "d1_sysbp_max",
+    "d1_sysbp_min",
+    "d1_resprate_max",
+    "d1_resprate_min",
+    "d1_spo2_min",
+    "d1_temp_max",
+    "d1_temp_min",
+    "d1_glucose_max",
+    "d1_creatinine_max",
+    "d1_bun_max",
+    "d1_wbc_max",
+    "d1_hematocrit_min",
+    "d1_sodium_min",
+    "d1_potassium_max"
+  ],
+  "high_missing_50_count": 74,
+  "high_missing_80_count": 34,
+  "random_split": {
+    "train_n": 73370,
+    "valid_n": 18343,
+    "train_mortality": 0.08630230339375766,
+    "valid_mortality": 0.08629995093496157
+  },
+  "missingness_assumption": "MCAR is not assumed; ICU missingness is treated as structured and potentially informative.",
+  "complete_case_role": "Sensitivity analysis only.",
+  "production_imputation_note": "Main deployable preprocessors do not use hospital_death in imputation.",
+  "imbalance_summary": {
+    "train_n": 73370,
+    "valid_n": 18343,
+    "train_deaths": 6332,
+    "valid_deaths": 1583,
+    "train_mortality_rate": 0.08630230339375766,
+    "valid_mortality_rate": 0.08629995093496157,
+    "recommended_metrics": [
+      "ROC-AUC",
+      "PR-AUC",
+      "calibration",
+      "sensitivity",
+      "specificity",
+      "PPV",
+      "NPV",
+      "threshold analysis"
+    ]
+  },
+  "multiple_imputation_artifacts": [
+    {
+      "imputation_number": 1,
+      "seed": 43,
+      "train_path": "preprocessing_outputs\\X_train_multiple_imputation_1.npy",
+      "valid_path": "preprocessing_outputs\\X_valid_multiple_imputation_1.npy",
+      "test_path": "preprocessing_outputs\\X_test_multiple_imputation_1.npy",
+      "preprocessor_path": "preprocessing_outputs\\multiple_imputation_preprocessor_1.joblib"
+    },
+    {
+      "imputation_number": 2,
+      "seed": 44,
+      "train_path": "preprocessing_outputs\\X_train_multiple_imputation_2.npy",
+      "valid_path": "preprocessing_outputs\\X_valid_multiple_imputation_2.npy",
+      "test_path": "preprocessing_outputs\\X_test_multiple_imputation_2.npy",
+      "preprocessor_path": "preprocessing_outputs\\multiple_imputation_preprocessor_2.joblib"
+    },
+    {
+      "imputation_number": 3,
+      "seed": 45,
+      "train_path": "preprocessing_outputs\\X_train_multiple_imputation_3.npy",
+      "valid_path": "preprocessing_outputs\\X_valid_multiple_imputation_3.npy",
+      "test_path": "preprocessing_outputs\\X_test_multiple_imputation_3.npy",
+      "preprocessor_path": "preprocessing_outputs\\multiple_imputation_preprocessor_3.joblib"
+    }
+  ],
+  "resampling_handoff": {
+    "cross_validation": "Use cv_fold_assignments.csv for 5-fold stratified CV and hospital-group CV.",
+    "bootstrap_uncertainty": "In the modeling notebook, bootstrap held-out predictions to estimate confidence intervals for AUROC, PR-AUC, calibration, sensitivity, specificity, PPV, and NPV.",
+    "important_distinction": "Holdout/bootstrap of predictions evaluates a fixed fitted model; CV/bootstrap over the full development process evaluates the model-building procedure."
+  }
+}

@@ -1,0 +1,4 @@
+feature_group,columns,main_model_use,reason
+direct identifiers,"['encounter_id', 'patient_id']",exclude,Identifiers do not represent clinical physiology and can cause leakage/memorization.
+APACHE prediction outputs,"['apache_4a_hospital_death_prob', 'apache_4a_icu_death_prob']",benchmark only,Existing clinical prediction outputs; used to compare whether ML improves on APACHE.
+site variables,"['hospital_id', 'icu_id']",sensitivity analysis,Can encode hospital/ICU practice patterns; compare with and without site variables.

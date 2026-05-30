@@ -16,7 +16,19 @@
       "Bash(jupyter nbconvert *)",
       "Bash(python -c \"import json; nb=json.load\\(open\\('EDA_final+preprocessing+model_training.ipynb', encoding='utf-8'\\)\\); print\\('cells:', len\\(nb['cells']\\)\\); [print\\(f'--- cell {i} [{c[\\\\\"cell_type\\\\\"]}] ---'\\); print\\(''.join\\(c['source']\\)[:300]\\) for i,c in enumerate\\(nb['cells']\\)]\")",
       "Bash(python _apply_stage1_calibration.py)",
-      "Bash(python -c \"import os; os.remove\\('_apply_stage1_calibration.py'\\); print\\('cleaned up'\\)\")"
+      "Bash(python -c \"import os; os.remove\\('_apply_stage1_calibration.py'\\); print\\('cleaned up'\\)\")",
+      "Bash(python _apply_remaining_gaps.py)",
+      "Bash(python -c \"import os; os.remove\\('_apply_remaining_gaps.py'\\); print\\('cleaned'\\)\")",
+      "Bash(python _convert_to_local.py)",
+      "Bash(python -c \"import os; os.remove\\('_convert_to_local.py'\\); print\\('cleaned'\\)\")",
+      "Bash(ls \"Instructions&Matirials/\")",
+      "Bash(ls \"Instructions&Materials/\")",
+      "Bash(python _apply_md_comparison.py)",
+      "Bash(python -c \"import os; os.remove\\('_apply_md_comparison.py'\\); print\\('cleaned'\\)\")",
+      "Bash(python _apply_uncertainty_items.py)",
+      "Bash(python -c \"import os; os.remove\\('_apply_uncertainty_items.py'\\); print\\('cleaned'\\)\")",
+      "Bash(python _apply_cal_scalar_ci.py)",
+      "Bash(python -c \"import os; os.remove\\('_apply_cal_scalar_ci.py'\\); print\\('cleaned'\\)\")"
     ]
   }
 }

@@ -1,0 +1,14 @@
+{
+  "best_model_by_validation_auroc": "spline_logistic_regression",
+  "best_model_auroc": 0.9019955463554442,
+  "best_model_pr_auc": 0.5613629646091883,
+  "important_caveat": "Final model choice should not be based on AUROC alone. For the course project, compare AUROC, PR-AUC, calibration, threshold behavior, subgroup performance, interpretability, and performance versus APACHE.",
+  "recommended_next_steps": [
+    "Review calibration curves and Brier scores.",
+    "Choose clinically meaningful thresholds.",
+    "Compare sensitivity, specificity, PPV, and NPV.",
+    "Report bootstrap uncertainty intervals.",
+    "Check subgroup performance by age, gender, ethnicity, hospital, and ICU type.",
+    "For LightGBM, add SHAP/PDP/local explanations in the explainability section."
+  ]
+}

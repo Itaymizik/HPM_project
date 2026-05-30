@@ -1,0 +1,21 @@
+{
+  "name": "lightgbm_xgboost",
+  "purpose": "High-performance gradient boosting path using native or structured missing-value handling.",
+  "target": "hospital_death",
+  "versions": {
+    "with_site": "Includes hospital_id and icu_id for maximum signal.",
+    "no_site": "Excludes hospital_id and icu_id for site-bias/generalizability sensitivity."
+  },
+  "preprocessing": [
+    "Exclude direct identifiers.",
+    "Exclude APACHE prediction outputs.",
+    "Preserve numeric NaN values.",
+    "Categorical missing values represented as Missing category.",
+    "No scaling."
+  ],
+  "intended_models": [
+    "LightGBM",
+    "XGBoost",
+    "CatBoost with adaptation"
+  ]
+}

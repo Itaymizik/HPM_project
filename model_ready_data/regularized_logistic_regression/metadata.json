@@ -1,0 +1,17 @@
+{
+  "name": "regularized_logistic_regression",
+  "purpose": "Interpretable regularized GLM path.",
+  "target": "hospital_death",
+  "preprocessing": [
+    "Drop direct identifiers.",
+    "Exclude APACHE prediction outputs.",
+    "Exclude site variables by default.",
+    "Median numeric imputation with missing indicators.",
+    "Categorical Missing category.",
+    "One-hot encoding.",
+    "Standard scaling."
+  ],
+  "intended_models": [
+    "LogisticRegression with L1/L2/elastic-net regularization"
+  ]
+}
